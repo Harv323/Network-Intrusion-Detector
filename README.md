@@ -6,7 +6,7 @@ A big-data machine learning pipeline that classifies network connections as **no
 
 Built as a solo term project for a Big Data Mining course at Stetson University.
 
-![Web app demo](images/demo_ui.png)
+![Web app demo](Repo%20images/demo_ui.png)
 
 ---
 
@@ -76,8 +76,8 @@ Evaluated on the 22,544-connection test set:
 | R2L | 4.4% |
 | U2R | 0.5% |
 
-![Confusion matrix](images/confusion_matrix.png)
-![Top 10 features](images/feature_importance.png)
+![Confusion matrix](Repo%20images/confusion_matrix.png)
+![Top 10 features](Repo%20images/feature_importance.png)
 
 ### What the results show
 - **Low false alarm rate (2.6%).** The model rarely flags legitimate traffic, which matters in a real security operations setting, where alert fatigue is a major problem.
