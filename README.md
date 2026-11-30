@@ -76,7 +76,7 @@ Evaluated on the 22,544-connection test set:
 | R2L | 4.4% |
 | U2R | 0.5% |
 
-![Confusion matrix](Repo%20images/confusion_matrix.png)
+![Confusion matrix](Repo%20images/confusion_matrix.webp)
 ![Top 10 features](Repo%20images/feature_importance.png)
 
 ### What the results show
